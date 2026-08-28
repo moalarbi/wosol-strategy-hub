@@ -57,28 +57,15 @@
     }
 
     .logo-block {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 4px;
+      display: block;
+      width: 168px;
+      line-height: 0;
     }
 
-    .logo-name {
-      font-family: 'Poppins', sans-serif;
-      font-size: 20px;
-      font-weight: 600;
-      letter-spacing: 0.22em;
-      color: var(--navy-deep);
-      line-height: 1;
-    }
-
-    .logo-sub {
-      font-family: 'Poppins', sans-serif;
-      font-size: 8px;
-      font-weight: 400;
-      letter-spacing: 0.34em;
-      color: var(--navy-light);
-      text-transform: uppercase;
+    .logo-block img {
+      display: block;
+      width: 100%;
+      height: auto;
     }
 
     .top-bar-meta {
@@ -374,7 +361,9 @@
 
     @media (max-width: 560px) {
       .page-wrapper { padding: 0 18px 48px; }
-      .top-bar { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .top-bar { gap: 20px; }
+      .logo-block { width: 132px; flex: 0 0 auto; }
+      .top-bar-meta { font-size: 9.5px; }
       .cards-grid { grid-template-columns: 1fr; }
       .strategy-card.featured { grid-column: span 1; }
       .summary-strip { grid-template-columns: repeat(2, 1fr); }
@@ -391,11 +380,10 @@
 
   <!-- Top Bar -->
   <header class="top-bar">
-    <div class="logo-block">
-      <span class="logo-name">WOSOL</span>
-      <span class="logo-sub">CONCIERGE</span>
+    <span class="top-bar-meta" dir="ltr">Strategy Hub · Confidential · 2025</span>
+    <div class="logo-block" aria-label="WOSOL Concierge">
+      <img src="assets/wosol-concierge-logo.png" alt="WOSOL Concierge" />
     </div>
-    <span class="top-bar-meta">Strategy Hub · Confidential · 2025</span>
   </header>
 
   <!-- Hero -->
